@@ -1449,6 +1449,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
+| [TELLTALE](https://theosintvault.io/telltale) | Browser-based text forensics for hidden characters and text-pattern analysis; processing stays in the browser. |
 | [Headlines.Sharethrough.com](https://headlines.sharethrough.com/) | analyzes headlines according to four indicators (strenghts, suggestions, engagement, impression) and gives a score from 1 to 100 |
 | [Wordtune.com](https://wordtune.com/read) | Provide a link to the text of the article or upload a PDF document. In response, the service will give a brief retelling of the main ideas of the text. |
 
@@ -1935,6 +1936,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
+| [The OSINT Grid](https://theosintvault.io/osint-grid) | Searchable directory of federal and state public-record sources, organized by jurisdiction and record type. |
 | [Afrobarometer](https://afrobarometer.org/online-data-analysis/analyse-online) | huge database of the results of sociological surveys conducted in African countries over the last 20 years |
 | [Arabbarometer](https://www.arabbarometer.org/survey-data/data-analysis-tool/) | database of the results of sociological surveys conducted in the Arab countries of Africa and the Middle East in 2007-2018 |
 | [dataset.domainsproject.org](https://dataset.domainsproject.org/) | dataset of 616 millions domains (16GB!) |
@@ -2054,6 +2056,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 
 | Link | Description |
 | --- | --- |
+| [Omertà](https://theosintvault.io/omerta) | Hosted identity research tool for supported public-source searches by username, name, phone, email, domain, and IP; no account required. |
 | [DaProfiler](https://github.com/TheRealDalunacrobate/DaProfiler) | Get emails, social medias, adresses of peoples using web scraping and google dorking |
 | [SingleHire](https://www.signalhire.com/candidates/47dc037faace4abeb0727d6f4d0f3079) | Tool for search contacts by full name, location and job title. Shows phones, emails, #Linkedin, #Facebook, #Twitter and other social media profile |
 | [Social Analyzer](https://github.com/qeeqbox/social-analyzer) | tool for searching nickname profiles on more than 300 sites |
@@ -2180,6 +2183,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 
 | Link | Description |
 | --- | --- |
+| [CLOCKEDF12](https://theosintvault.io/clockedf12) | Chromium extension that captures and organizes page and network evidence locally in the browser. |
 | [Web history stat](https://chrome.google.com/webstore/detail/web-history-stat/fccaimiahhpljpnlnheimldcfhdhjgdl/related) | detailed statistics of your browser history |
 | [coveryourtracks.eff.org](https://coveryourtracks.eff.org) | can tell a lot about your browser and computer, including showing a list of installed fonts on the system. |
 | [Webmapper](https://chrome.google.com/webstore/detail/webmapper/foachceonkmkeiigdbkjcihnaabppicf/related) | Extension that create a map-visualization based by browser history. A visual representation of the most visited sites in 10, 20, 50 or 100 days. Zoomable and searchable. |
